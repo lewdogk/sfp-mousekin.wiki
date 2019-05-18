@@ -1,4 +1,4 @@
-# Mousekin Mod Wiki
+# Mousekin Mod
 ## Races
 * [Mousekin](MousekinRace)
 
