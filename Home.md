@@ -1,11 +1,11 @@
 # Mousekin Mod Wiki
-## Races Added
+## Races
 * [Mousekin](MousekinRace)
 
-## Locations Added
+## Locations
 * [Mousekin City](MousekinCity)
 * [Outskirts](Outskirts)
 
-## Characters Added
+## Characters
 
-## Events Added
+## Events
